@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scapy
+pandas
+plotly
+jinja2
+python-multipart
+watchdog

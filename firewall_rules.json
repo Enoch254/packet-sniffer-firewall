@@ -1,0 +1,38 @@
+[
+    {
+        "action": "ALLOW",
+        "protocol": "TCP",
+        "target_ip": "*",
+        "target_port": "80"
+    },
+    {
+        "action": "ALLOW",
+        "protocol": "TCP",
+        "target_ip": "*",
+        "target_port": "443"
+    },
+    {
+        "action": "ALLOW",
+        "protocol": "UDP",
+        "target_ip": "*",
+        "target_port": "53"
+    },
+    {
+        "action": "BLOCK",
+        "protocol": "TCP",
+        "target_ip": "*",
+        "target_port": "22"
+    },
+    {
+        "action": "BLOCK",
+        "protocol": "ICMP",
+        "target_ip": "*",
+        "target_port": "*"
+    },
+    {
+        "action": "ALLOW",
+        "protocol": "TCP",
+        "target_ip": "8.8.8.8",
+        "target_port": "*8.8.8.8"
+    }
+]
